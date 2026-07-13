@@ -9,6 +9,11 @@ import SwiftUI
 
 @main
 struct _______App: App {
+    init() {
+        // アプリ起動時にBGMを開始
+        BGMManager.shared.playBGMForCurrentRank()
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
